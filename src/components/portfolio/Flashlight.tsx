@@ -11,7 +11,12 @@ export function Flashlight() {
   useEffect(() => {
     if (!enabled) return;
 
+    const desktopPointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+    const disableWithoutPointer = () => {
+      if (!desktopPointer.matches) setEnabled(false);
+    };
     const moveBeam = (event: PointerEvent) => {
+      if (event.pointerType === "touch") return;
       overlay.current?.style.setProperty("--beam-x", `${event.clientX}px`);
       overlay.current?.style.setProperty("--beam-y", `${event.clientY}px`);
     };
@@ -20,11 +25,11 @@ export function Flashlight() {
     };
 
     window.addEventListener("pointermove", moveBeam, { passive: true });
-    window.addEventListener("pointerdown", moveBeam, { passive: true });
+    desktopPointer.addEventListener("change", disableWithoutPointer);
     window.addEventListener("keydown", onKeyDown);
     return () => {
       window.removeEventListener("pointermove", moveBeam);
-      window.removeEventListener("pointerdown", moveBeam);
+      desktopPointer.removeEventListener("change", disableWithoutPointer);
       window.removeEventListener("keydown", onKeyDown);
     };
   }, [enabled]);

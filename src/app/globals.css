@@ -108,11 +108,12 @@
   pointer-events: none;
   background: radial-gradient(
     circle clamp(10rem, 24vw, 21rem) at var(--beam-x, 50%) var(--beam-y, 45%),
-    rgb(255 189 0 / 0.10),
-    transparent 42%,
-    rgb(255 189 0 / 0.15) 56%,
-    rgb(9 11 13 / 0.56) 78%,
-    rgb(9 11 13 / 0.84) 100%
+    rgb(9 11 13 / 0) 15%,
+    rgb(9 11 13 / 0.05) 33%,
+    rgb(9 11 13 / 0.25) 54%,
+    rgb(9 11 13 / 0.52) 74%,
+    rgb(9 11 13 / 0.68) 91%,
+    rgb(9 11 13 / 0.7) 100%
   );
 }
 
@@ -122,7 +123,7 @@ body:has(:focus-visible:not(.flashlight-toggle)) .flashlight-overlay { display: 
   .flashlight-overlay { --beam-x: 50% !important; --beam-y: 45% !important; }
 }
 
-@media (forced-colors: active) {
+@media (hover: none), (pointer: coarse), (pointer: none), (forced-colors: active) {
   .flashlight-toggle, .flashlight-overlay { display: none; }
 }
 .menu-toggle { display: none; }
