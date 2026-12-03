@@ -95,6 +95,36 @@
 .nav-contact { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 600; }
 .icon-button { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; cursor: pointer; border-radius: 5px; }
 .icon-button:hover { background: var(--muted); }
+.flashlight-toggle[aria-pressed="true"] {
+  color: var(--primary);
+  background: var(--muted);
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+
+.flashlight-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 59;
+  pointer-events: none;
+  background: radial-gradient(
+    circle clamp(10rem, 24vw, 21rem) at var(--beam-x, 50%) var(--beam-y, 45%),
+    rgb(255 189 0 / 0.10),
+    transparent 42%,
+    rgb(255 189 0 / 0.15) 56%,
+    rgb(9 11 13 / 0.56) 78%,
+    rgb(9 11 13 / 0.84) 100%
+  );
+}
+
+body:has(:focus-visible:not(.flashlight-toggle)) .flashlight-overlay { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .flashlight-overlay { --beam-x: 50% !important; --beam-y: 45% !important; }
+}
+
+@media (forced-colors: active) {
+  .flashlight-toggle, .flashlight-overlay { display: none; }
+}
 .menu-toggle { display: none; }
 .mobile-navigation { position: absolute; top: 100%; inset-inline: 0; max-height: calc(100dvh - 86px); overflow-y: auto; background: var(--background); padding: 14px 22px; border: 1px solid var(--border); }
 .mobile-navigation a { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid var(--border); }

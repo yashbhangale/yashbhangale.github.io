@@ -6,6 +6,7 @@ import { ArrowUpRight, Menu, Moon, Sun, X } from "lucide-react";
 import { usePathname } from "next/navigation";
 
 import { resumeUrl } from "@/data/profile";
+import { Flashlight } from "./Flashlight";
 const links = [
   { label: "Work", href: "/projects" },
   { label: "About", href: "/#about" },
@@ -49,6 +50,7 @@ export function Navigation() {
         <div className="nav-utilities">
           <a className="nav-contact" href="mailto:yashbhangale9@gmail.com">Let’s talk <ArrowUpRight size={15} /></a>
           <button className="icon-button" onClick={toggleTheme} aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}>{isDark ? <Sun size={18} /> : <Moon size={18} />}</button>
+          <Flashlight />
           <button className="icon-button menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="mobile-navigation" aria-label={menuOpen ? "Close navigation" : "Open navigation"}>{menuOpen ? <X size={22} /> : <Menu size={22} />}</button>
         </div>
         {menuOpen && <div id="mobile-navigation" className="mobile-navigation">
