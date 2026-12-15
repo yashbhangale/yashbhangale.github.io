@@ -8,8 +8,8 @@ import { AIChatbot } from "@/components/ai/AIChatbot";
 export const metadata: Metadata = {
   title: "Ask AI",
   description: "Ask Yash Bhangale’s AI assistant about his projects, infrastructure experience, skills, and work.",
-  alternates: { canonical: "https://yashbhangale.site/ask-ai" },
-  openGraph: { title: "Ask AI | Yash Bhangale", description: "Explore Yash’s engineering work through a dedicated AI assistant.", url: "https://yashbhangale.site/ask-ai", type: "website" },
+  alternates: { canonical: "https://yashbhangale.com/ask-ai" },
+  openGraph: { title: "Ask AI | Yash Bhangale", description: "Explore Yash’s engineering work through a dedicated AI assistant.", url: "https://yashbhangale.com/ask-ai", type: "website" },
 };
 
 export default function AskAIPage() {

@@ -6,7 +6,7 @@
 I build **end-to-end scalable products**, focusing on **full-stack development, DevOps, and product engineering**.  
 From rapid MVPs to production-grade systems — I like shipping things that actually get used.
 
-🔗 Portfolio: https://yashbhangale.site
+🔗 Portfolio: https://yashbhangale.com
 
 ---
 

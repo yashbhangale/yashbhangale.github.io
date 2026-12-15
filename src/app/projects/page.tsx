@@ -8,11 +8,11 @@ import { projects } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Projects",
   description: "Cloud infrastructure, DevSecOps automation, Kubernetes platforms, AI tooling, and products built by Yash Bhangale. Explore architectures and implementation details.",
-  alternates: { canonical: "https://yashbhangale.site/projects" },
+  alternates: { canonical: "https://yashbhangale.com/projects" },
   openGraph: {
     title: "Projects | Yash Bhangale",
     description: "Selected infrastructure, automation, and product engineering work, with architecture diagrams and source code.",
-    url: "https://yashbhangale.site/projects",
+    url: "https://yashbhangale.com/projects",
     type: "website",
   },
 };

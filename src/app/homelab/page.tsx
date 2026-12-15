@@ -43,13 +43,13 @@ export const metadata: Metadata = {
     "yash bhangale homelab",
   ],
   alternates: {
-    canonical: "https://yashbhangale.site/homelab",
+    canonical: "https://yashbhangale.com/homelab",
   },
   openGraph: {
     title: "Homelab Architecture | Yash Bhangale",
     description:
       "Interactive diagram and full breakdown of a single-node K3s homelab: zero-trust ingress, VPN-only admin, GitOps delivery, and eight self-hosted services.",
-    url: "https://yashbhangale.site/homelab",
+    url: "https://yashbhangale.com/homelab",
     siteName: "Hire Yash Bhangale - DevOps & Cloud Specialist",
     type: "website",
     images: [
@@ -193,12 +193,12 @@ export default function HomelabPage() {
     headline: "Homelab Architecture",
     description:
       "A single-node K3s homelab behind Cloudflare Tunnel and Tailscale, running eight self-hosted services with GitOps via ArgoCD and Sealed Secrets.",
-    url: "https://yashbhangale.site/homelab",
-    image: "https://yashbhangale.site/imgs/arch.png",
+    url: "https://yashbhangale.com/homelab",
+    image: "https://yashbhangale.com/imgs/arch.png",
     author: {
       "@type": "Person",
       name: "Yash Bhangale",
-      url: "https://yashbhangale.site",
+      url: "https://yashbhangale.com",
       jobTitle: "DevOps Engineer",
     },
     about: [

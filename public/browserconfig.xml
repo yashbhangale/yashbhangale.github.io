@@ -9,7 +9,7 @@
             <TileColor>#000000</TileColor>
         </tile>
         <notification>
-            <polling-uri src="https://yashbhangale.site"/>
+            <polling-uri src="https://yashbhangale.com"/>
             <frequency>30</frequency>
             <cycle>1</cycle>
         </notification>

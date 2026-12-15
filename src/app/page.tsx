@@ -14,7 +14,7 @@ export default function Home() {
   const personStructuredData = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "@id": "https://yashbhangale.site/#person",
+    "@id": "https://yashbhangale.com/#person",
     "name": "Yash Bhangale",
     "alternateName": ["Yash", "YashBhangale"],
     "givenName": "Yash",
@@ -22,11 +22,11 @@ export default function Home() {
     "gender": "Male",
     "email": "yashbhangale9@gmail.com",
     "telephone": "+91-8169362024",
-    "url": "https://yashbhangale.site",
+    "url": "https://yashbhangale.com",
     "image": {
       "@type": "ImageObject",
-      "url": "https://yashbhangale.site/yash-bhangale.webm",
-      "contentUrl": "https://yashbhangale.site/yash-bhangale.mp4",
+      "url": "https://yashbhangale.com/yash-bhangale.webm",
+      "contentUrl": "https://yashbhangale.com/yash-bhangale.mp4",
       "caption": "Yash Bhangale - Cloud / DevOps Engineer"
     },
     "jobTitle": ["Cloud Engineer", "DevOps Engineer", "Platform Engineer"],
@@ -133,12 +133,12 @@ export default function Home() {
   const websiteStructuredData = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": "https://yashbhangale.site/#website",
-    "url": "https://yashbhangale.site",
+    "@id": "https://yashbhangale.com/#website",
+    "url": "https://yashbhangale.com",
     "name": "Hire Yash Bhangale - Cloud / DevOps Engineer",
     "description": "Professional portfolio of Yash Bhangale, passionate Cloud / DevOps Engineer available for hire. Specializing in AWS, DevSecOps, and Infrastructure Automation.",
     "publisher": {
-      "@id": "https://yashbhangale.site/#person"
+      "@id": "https://yashbhangale.com/#person"
     },
     "inLanguage": "en-US",
     "copyrightYear": "2025",
@@ -146,7 +146,7 @@ export default function Home() {
       "@type": "SearchAction",
       "target": {
         "@type": "EntryPoint",
-        "urlTemplate": "https://yashbhangale.site/?q={search_term_string}"
+        "urlTemplate": "https://yashbhangale.com/?q={search_term_string}"
       },
       "query-input": "required name=search_term_string"
     }
@@ -160,37 +160,37 @@ export default function Home() {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://yashbhangale.site"
+        "item": "https://yashbhangale.com"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "About",
-        "item": "https://yashbhangale.site/#about"
+        "item": "https://yashbhangale.com/#about"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": "Skills",
-        "item": "https://yashbhangale.site/#skills"
+        "item": "https://yashbhangale.com/#skills"
       },
       {
         "@type": "ListItem",
         "position": 4,
         "name": "Projects",
-        "item": "https://yashbhangale.site/#projects"
+        "item": "https://yashbhangale.com/#projects"
       },
       {
         "@type": "ListItem",
         "position": 5,
         "name": "Experience",
-        "item": "https://yashbhangale.site/#experience"
+        "item": "https://yashbhangale.com/#experience"
       },
       {
         "@type": "ListItem",
         "position": 6,
         "name": "Contact",
-        "item": "https://yashbhangale.site/#contact"
+        "item": "https://yashbhangale.com/#contact"
       }
     ]
   };

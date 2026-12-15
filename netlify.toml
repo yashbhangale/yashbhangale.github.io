@@ -11,6 +11,24 @@
 [build.environment]
   NEXT_PRIVATE_TARGET = "server"
 
+[[redirects]]
+  from = "https://yashbhangale.site/*"
+  to = "https://yashbhangale.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.yashbhangale.site/*"
+  to = "https://yashbhangale.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.yashbhangale.com/*"
+  to = "https://yashbhangale.com/:splat"
+  status = 301
+  force = true
+
 # Redirect rules for SPA routing
 [[redirects]]
   from = "/*"
@@ -36,4 +54,4 @@
   for = "/robots.txt" 
   [headers.values]
     Content-Type = "text/plain"
-    Cache-Control = "public, max-age=86400" 
+    Cache-Control = "public, max-age=86400"

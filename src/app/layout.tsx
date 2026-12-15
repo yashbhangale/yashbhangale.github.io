@@ -37,12 +37,12 @@ export const metadata: Metadata = {
     "smart india hackathon finalist",
     "remote devops engineer",
     "freelance cloud engineer",
-    "yashbhangale.site",
+    "yashbhangale.com",
     "full stack developer india",
     "bangalore devops engineer",
     "mumbai backend developer"
   ],
-  authors: [{ name: "Yash Bhangale", url: "https://yashbhangale.site" }],
+  authors: [{ name: "Yash Bhangale", url: "https://yashbhangale.com" }],
   creator: "Yash Bhangale",
   publisher: "Yash Bhangale",
   classification: "Technology Portfolio",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: true,
   },
-  metadataBase: new URL("https://yashbhangale.site"),
+  metadataBase: new URL("https://yashbhangale.com"),
   alternates: {
     canonical: "/",
     languages: {
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "profile",
     locale: "en_US",
-    url: "https://yashbhangale.site",
+    url: "https://yashbhangale.com",
     title: "Yash Bhangale | Cloud / DevOps & AI Infrastructure Engineer",
     description: "Hire a skilled DevOps Engineer with 1+ years experience in Kubernetes, AWS, Azure, CI/CD pipelines, and infrastructure automation. Mumbai Hackathon winner available for remote work.",
     siteName: "Hire Yash Bhangale - DevOps & Cloud Specialist",

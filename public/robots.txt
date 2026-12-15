@@ -1,11 +1,11 @@
-# Robots.txt for yashbhangale.site
+# Robots.txt for yashbhangale.com
 # This file tells search engine crawlers which pages or files they can or can't request from your site
 
 User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://yashbhangale.site/sitemap.xml
+Sitemap: https://yashbhangale.com/sitemap.xml
 
 # Disallow crawling of API routes (if any)
 Disallow: /api/

@@ -10,7 +10,7 @@ import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { Metadata } from 'next'
 
-const siteUrl = 'https://yashbhangale.site'
+const siteUrl = 'https://yashbhangale.com'
 
 interface BlogPostPageProps {
   params: Promise<{
