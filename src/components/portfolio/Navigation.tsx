@@ -55,7 +55,7 @@ export function Navigation() {
         </div>
         {menuOpen && <div id="mobile-navigation" className="mobile-navigation">
           {[...links, { label: "Skills", href: "/#skills" }, { label: "Homelab", href: "/homelab" }, { label: "Contact", href: "/#contact" }].map(link => <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)}>{link.label}<ArrowUpRight size={16} /></Link>)}
-          <a href="https://notes.yashbhangale.site" target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Notes <ArrowUpRight size={16} /></a>
+          <a href="https://notes.yashbhangale.com" target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Notes <ArrowUpRight size={16} /></a>
           <a href={resumeUrl} target="_blank" rel="noopener noreferrer" onClick={() => setMenuOpen(false)}>Résumé <ArrowUpRight size={16} /></a>
         </div>}
       </nav>
